@@ -1,0 +1,20 @@
+[
+    {
+        "id": "1",
+        "nombre": "Hamburguesa Especial",
+        "precio": 5.5,
+        "categoria": "Platos Fuertes"
+    },
+    {
+        "id": "2",
+        "nombre": "Jugo Natural de Naranja",
+        "precio": 1.75,
+        "categoria": "Bebidas"
+    },
+    {
+        "id": "3",
+        "nombre": "Porcion de Papas Fritas",
+        "precio": 2.0,
+        "categoria": "Acompañantes"
+    }
+]
