@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "Seco de Pollo",
+    "precio": 3.50
+  },
+  {
+    "id": 2,
+    "nombre": "Encebollado",
+    "precio": 4.00
+  },
+  {
+    "id": 3,
+    "nombre": "Jugo Natural",
+    "precio": 1.50
+  }
+]

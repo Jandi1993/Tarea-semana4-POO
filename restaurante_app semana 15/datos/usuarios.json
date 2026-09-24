@@ -1,0 +1,4 @@
+[
+  {"id": 1, "nombre": "admin", "rol": "Administrador"},
+  {"id": 2, "nombre": "Carlos Perez", "rol": "Atención"}
+]

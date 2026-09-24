@@ -1,0 +1,10 @@
+[
+    {
+        "id_venta": 1,
+        "usuario": "admin",
+        "producto": "Seco de Pollo",
+        "cantidad": 1,
+        "fecha": "2026-09-24 00:32:05",
+        "total": 3.5
+    }
+]
